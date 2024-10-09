@@ -1,9 +1,11 @@
 Welcome to the TheEnergyRace wiki!
 
+## Duplicating Resource Seeds
 Resource seeds can be found all around the world. This guide will show how you can automate them into useful materials. Creating infinite seeds requires 2 millstones feeding seeds into each other.
 
 ![Untitled](https://github.com/user-attachments/assets/97bd1bd2-fa8d-4f0d-9862-cd7cadd33506)
 
+## Processing Resource Seeds
 A mechanical press can be used to turn the seeds into nuggets.
 
 ![Untitled](https://github.com/user-attachments/assets/d70d8c2d-f728-4482-94ca-f892b85aff4d)
