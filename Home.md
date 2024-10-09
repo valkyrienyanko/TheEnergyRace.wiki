@@ -1,8 +1,6 @@
 Welcome to the TheEnergyRace wiki!
 
-Resource seeds can be found all around the world. This guide will show how you can automate them into useful materials. 
-
-Creating infinite seeds requires 2 millstones feeding seeds into each other.
+Resource seeds can be found all around the world. This guide will show how you can automate them into useful materials. Creating infinite seeds requires 2 millstones feeding seeds into each other.
 
 ![Untitled](https://github.com/user-attachments/assets/97bd1bd2-fa8d-4f0d-9862-cd7cadd33506)
 
@@ -15,3 +13,6 @@ Feed the nuggets into a Gold Auto Crafting Table. Use a vanilla Minecraft hopper
 ![Untitled](https://github.com/user-attachments/assets/4bf912ca-138b-48cb-9b5e-ef0790a1acd2)
 
 And that's it, you just learned how to automate infinite resources!
+
+> [!NOTE]
+> Have a suggestion for the modpack? Contact `valky5` over Discord.
