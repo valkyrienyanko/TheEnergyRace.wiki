@@ -4,7 +4,7 @@ In-game press E to open the inventory screen and click the quest book icon far t
 ## Adding Blocks to Vein Mine Whitelist
 There are two ways to do this. Edit the config directly at `config\diggusmaximus\blacklist.json5` or in game `Esc > Mods > "Diggus Maximus" > Config > Blacklist`.
 
-## Removing Files from Cache
+## Updating the `.gitignore`
 There may be some files I forgot to ignore in the `.gitignore`
 
 Lets say they are `.bak` files.
