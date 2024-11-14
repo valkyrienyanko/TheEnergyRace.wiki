@@ -17,4 +17,4 @@ Feed the nuggets into a Gold Auto Crafting Table. Use a vanilla Minecraft hopper
 And that's it, you just learned how to automate infinite resources!
 
 > [!NOTE]
-> Have a suggestion for the modpack? Or maybe a question? Message `valky5` over Discord.
+> Have a suggestion for the modpack? Or maybe a question? Message `valky5` over Discord. Please note that the modpack has never been "fully" tested as in played from start to end so you may encounter crashes.
