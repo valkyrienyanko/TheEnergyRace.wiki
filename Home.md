@@ -1,4 +1,4 @@
-Welcome to the TheEnergyRace wiki!
+Welcome to the TheEnergyRace wiki! I'm sure you will all find a more efficient way to duplicate resources, this is just one way I've come up with.
 
 ## Duplicating Resource Seeds
 Resource seeds can be found all around the world. This guide will show how you can automate them into useful materials. Creating infinite seeds requires 2 millstones feeding seeds into each other.
