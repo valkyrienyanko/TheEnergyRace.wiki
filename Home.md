@@ -6,7 +6,7 @@ Resource seeds can be found all around the world. This guide will show how you c
 ![Untitled](https://github.com/user-attachments/assets/97bd1bd2-fa8d-4f0d-9862-cd7cadd33506)
 
 ## Processing Resource Seeds
-A mechanical press can be used to turn the seeds into nuggets.
+A mechanical press can be used to turn the seeds into nuggets. Note that regular seeds are iron but there are a lot of other seeds that provide other kinds of materials. For example potatoes can be turned into copper.
 
 ![Untitled](https://github.com/user-attachments/assets/d70d8c2d-f728-4482-94ca-f892b85aff4d)
 
